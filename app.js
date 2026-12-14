@@ -24,3 +24,7 @@ console.log(dashboardPage);
 
 const profilePage = "This is the profile page of my Git practice application.";
 console.log(profilePage);
+
+const settingsPage =
+  "This is the settings page of my Git practice application.";
+console.log(settingsPage);
