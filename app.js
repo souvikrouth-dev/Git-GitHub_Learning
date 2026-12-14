@@ -1,2 +1,6 @@
 const homepage = "This is the homepage of my Git practice application.";
 console.log(homepage);
+
+const aboutPage = "This is the about page of my Git practice application.";
+cosole.log(aboutPage);
+
