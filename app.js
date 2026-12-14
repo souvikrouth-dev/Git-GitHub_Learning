@@ -6,3 +6,6 @@ cosole.log(aboutPage);
 
 const contactPage = "This is the contact page of my Git practice application.";
 console.log(contactPage);
+
+const servicesPage = "This is the services page of my Git practice application.";
+console.log(servicesPage);
