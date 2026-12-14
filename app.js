@@ -13,3 +13,7 @@ console.log(servicesPage);
 
 const loginPage = "This is the login page of my Git practice application.";
 console.log(loginPage);
+
+const registerPage =
+  "This is the register page of my Git practice application.";
+console.log(registerPage);
