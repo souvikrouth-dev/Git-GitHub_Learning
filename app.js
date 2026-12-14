@@ -21,3 +21,6 @@ console.log(registerPage);
 const dashboardPage =
   "This is the dashboard page of my Git practice application.";
 console.log(dashboardPage);
+
+const paymentPage = "This is the payment page of my Git practice application.";
+console.log(paymentPage);
